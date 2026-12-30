@@ -60,7 +60,7 @@ outputs/          results (none yet)
 
 ## Use of AI tools
 
-This project is designed, directed and executed by the author. Scope, setting, population structure, comparator selection, and every inclusion and exclusion in the landscape table were the author's own judgements. They were made by reading the NICE guidance and the trial publications directly and by weighing their clinical and methodological relevance to the England decision problem.
+This project is designed, directed and executed by the author (Zoubayda Baoubbou). Scope, setting, population structure, comparator selection, and every inclusion and exclusion in the landscape table were the author's own judgements. They were made by reading the NICE guidance and the trial publications directly and by weighing their clinical and methodological relevance to the England decision problem.
 
 AI assistance (Claude) supported specific tasks: retrieving sources, cross-checking trial registry records, suggesting draft wording and flagging inconsistencies for review. AI suggestions were treated as leads to check, not as evidence. The author accepted, corrected or rejected each one, and verified every entry against the cited primary sources before it was included.
 
